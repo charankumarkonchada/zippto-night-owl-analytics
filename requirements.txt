@@ -1,0 +1,7 @@
+pandas==2.2.2
+numpy
+duckdb==2.0.1
+streamlit
+plotly
+scipy
+statsmodels
