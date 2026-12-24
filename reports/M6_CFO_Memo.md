@@ -1,78 +1,52 @@
-
 # ZIPPT0 – CFO DECISION MEMO
 
-**To:** Chief Financial Officer, Zippto
-**Subject:** Night Operations and Free Delivery Experiment
+**To:** Chief Financial Officer, Zippto  
+**Subject:** Night Operations and Free Delivery Experiment  
 **Analysis Period:** 28 September – 22 November 2026
 
 ## 1. Executive Decision
 
-Continue the night-service operation selectively, but do not expand it
-universally until unit economics improve. Do not roll out free delivery
-to all night customers.
+Continue Night Owl operations selectively as a controlled pilot. Do not expand universally or introduce free delivery to all night customers until profitability improves.
 
-Night operations generate meaningful customer activity, but current
-contribution margins indicate that the service is not yet profitable.
+## 2. Key Business Findings
 
-## 2. Key Business Evidence
+- Delivered orders: **173,726**
+- Gross GMV: **₹9.70 crore**
+- Night order share: **16.89%**
+- Night repeat customer rate: **85.72%**
+- Night AOV: **₹475.08**, compared with day AOV of ₹575.30
+- Night on-time delivery: **80.31%**, compared with day performance of 66.58%
 
-- Delivered orders since launch: 173,726.
-- Gross GMV: ₹9.70 crore.
-- Night order share: 16.89%.
-- Night average order value: ₹475.08.
-- Day average order value: ₹575.30.
-- Night on-time delivery: 80.31%.
-- Day on-time delivery: 66.58%.
-- Night repeat customer rate: 85.72%.
+## 3. Profitability
 
-## 3. Profitability Concerns
+- Day contribution per order: **₹97.17**
+- Night contribution per order: **-₹21.53**
+- Total night contribution: approximately **-₹6.32 lakh**
+- Weakest city economics: Hyderabad (-₹52.14/order) and Gurugram (-₹50.65/order).
 
-- Day contribution per order: ₹97.17.
-- Night contribution per order: approximately -₹21.53.
-- Total night contribution: approximately -₹6.32 lakh.
-- Hyderabad has the worst night contribution per order: -₹52.14.
-- Gurugram follows at -₹50.65.
-
-Night operations need improvements in order density, delivery economics,
-and store operating costs.
+Despite strong repeat usage and delivery performance, night operations currently have negative unit economics.
 
 ## 4. Free Delivery Experiment
 
-Free delivery increased night orders per assigned customer by 14.85%.
+Free delivery increased night orders per assigned customer by **14.85%**, but conversion improvement was not statistically significant.
 
-However:
-- Conversion improvement was not statistically significant.
-- Contribution per assigned customer decreased from ₹40.30 to ₹27.82.
-- Contribution decreased by approximately 30.97%.
-- The contribution difference was statistically significant.
+Contribution per assigned customer fell from **₹40.30 to ₹27.82**, a reduction of approximately **30.97%**. This difference was statistically significant.
 
-Therefore, universal free delivery is not recommended.
+**Decision:** Do not implement universal free delivery.
 
 ## 5. Recommended Actions
 
-1. Continue night operations as a controlled pilot rather than expanding
-   to every location.
-2. Prioritize Hyderabad and Gurugram for cost optimization.
-3. Test minimum basket values for free-delivery promotions.
-4. Improve order density and rider utilization during night hours.
-5. Monitor contribution margin per order and per store-night.
-6. Review performance weekly before making expansion decisions.
+1. Continue night operations as a selective pilot.
+2. Prioritize cost optimization in Hyderabad and Gurugram.
+3. Test minimum basket thresholds for promotional delivery.
+4. Improve order density and rider utilization.
+5. Monitor contribution per order and per store-night weekly.
+6. Expand only when night contribution becomes consistently positive.
 
-## 6. Risks and Limitations
+## 6. Risks and Final Recommendation
 
-- The analysis covers the available period ending 22 November 2026.
-- Weekly experiment lift declined over time; a novelty effect is possible
-  but not proven.
-- Fixed night store costs materially affect profitability.
-- Further testing is needed before applying experiment results to every
-  customer segment or city.
+The analysis covers data through 22 November 2026. Fixed night operating costs and declining weekly experiment lift require continued monitoring. A novelty effect is possible but not proven.
 
-## 7. Final CFO Recommendation
+**Final decision:** Protect profitable growth rather than maximizing order volume. Continue selectively, improve unit economics, and reassess expansion after sustained profitability is achieved.
 
-Protect profitable growth rather than maximizing order volume.
-
-Maintain a selective night-service pilot, optimize the weakest cities,
-and avoid universal free delivery. Reassess expansion only after night
-contribution margins become consistently positive.
-
-**Decision: Selective continuation with profitability improvements.**
+**Prepared for:** Zippto Finance Leadership
