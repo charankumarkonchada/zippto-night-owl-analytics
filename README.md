@@ -15,6 +15,32 @@ Zippto is a data analytics project that evaluates the business performance of a 
 
 The project analyzes 16 weeks of order data across Bengaluru, Gurugram, Hyderabad, and Mumbai, focusing on night delivery performance, unit economics, customer behavior, and a free-delivery experiment.
 
+## Processed Data Files
+
+The `data/processed/` directory contains cleaned and analysis-ready datasets generated during the Zippto Night Owl Analytics project.
+
+| File | Description |
+|---|---|
+| `cleaned_orders.csv` | Cleaned order dataset after data preprocessing and quality checks. |
+| `delivered_orders.csv` | Delivered order records used for completed-order analysis. |
+| `launch_orders.csv` | Delivered orders used for Night Owl launch-period analysis. |
+| `launch_refunds.csv` | Refund records associated with the launch-period analysis. |
+| `refunds.csv` | Refund records used for refund and revenue analysis. |
+| `experiment_results.csv` | Results comparing the control and free-delivery experiment groups. |
+| `experiment_economics.csv` | Financial comparison of the experiment groups, including revenue, discounts, delivery fees and contribution. |
+| `experiment_contribution.csv` | Contribution analysis at the assigned-customer level. |
+| `weekly_experiment_lift.csv` | Weekly comparison of night-order performance between experiment groups. |
+
+### Data Processing Workflow
+
+1. **Data Cleaning:** Removed duplicate records, excluded test orders, standardized city names and handled timestamps.
+2. **Data Preparation:** Created analysis-ready datasets for delivered orders, launch-period performance and refunds.
+3. **Business Analysis:** Calculated order metrics, revenue, delivery performance and unit economics.
+4. **Experiment Analysis:** Compared free delivery against the control group and evaluated order lift and contribution.
+5. **Visualization:** Used the processed datasets to power the interactive Streamlit dashboard.
+
+These datasets support the business analysis, A/B testing, financial evaluation and dashboard presented in this project.
+
 ## Business Objectives
 
 - Compare night and day delivery performance.
